@@ -1,0 +1,13 @@
+<h1>Quote Details</h1>
+
+<p><strong>Text:</strong> <%= quote.text %></p>
+<p><strong>Author:</strong> <%= quote.author %></p>
+<p><strong>Category:</strong> <%= quote.category || '-' %></p>
+
+<a href="/quotes/<%= quote._id %>/edit">Edit</a>
+
+<form action="/quotes/<%= quote._id %>?_method=DELETE" method="POST" style="margin-top: 10px;">
+  <button type="submit">Delete</button>
+</form>
+
+<a href="/quotes">Back</a>

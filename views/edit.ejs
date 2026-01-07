@@ -1,0 +1,16 @@
+<h1>Edit Quote</h1>
+
+<form action="/quotes/<%= quote._id %>?_method=PUT" method="POST">
+  <label>Text</label>
+  <input name="text" value="<%= quote.text %>" required />
+
+  <label>Author</label>
+  <input name="author" value="<%= quote.author %>" required />
+
+  <label>Category</label>
+  <input name="category" value="<%= quote.category %>" />
+
+  <button type="submit">Update</button>
+</form>
+
+<a href="/quotes/<%= quote._id %>">Cancel</a>
